@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Mobile Unlearning</string>
+    <string name="btn_start">Unlearning\'i Başlat</string>
+    <string name="status_idle">Hazır. Butona basarak gradient ascent\'i başlat.</string>
+</resources>
